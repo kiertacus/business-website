@@ -1,0 +1,10 @@
+// Kombai Tech Stack Configuration
+// Each value must be a string or an array of strings.
+// Example: "Framework": "Vite" or "Project Type": ["React", "Vue"]
+{
+  "Project Type": "Vanilla JS",
+  "CSS Implementation": "Vanilla CSS",
+  "TS/JS": "JS",
+  "Server Runtime": "PHP 8.1",
+  "Language backend": "PHP"
+}

@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "911 Carrera",
+        "brand": "Porsche",
+        "year": 2024,
+        "price": 120000,
+        "mileage": 0,
+        "color": "Black",
+        "transmission": "Automatic",
+        "fuel_type": "Petrol",
+        "engine": "3.0L Twin-Turbo",
+        "horsepower": 379,
+        "acceleration": "0-100: 3.7s",
+        "top_speed": "293 km/h",
+        "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect fill='%231a1a1a' width='500' height='350'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3E911 Carrera%3C/text%3E%3Ctext x='50%25' y='60%25' font-size='24' fill='%23888' text-anchor='middle'%3E3.0L Twin-Turbo%3C/text%3E%3C/svg%3E",
+        "description": "The iconic 911 Carrera delivers thrilling performance with everyday practicality.",
+        "features": [
+            "Adaptive Suspension",
+            "Ceramic Brakes",
+            "Panoramic Sunroof",
+            "Premium Audio"
+        ],
+        "status": "sold",
+        "created_at": "2026-04-21 06:16:00"
+    },
+    {
+        "id": 2,
+        "name": "911 GT3",
+        "brand": "Porsche",
+        "year": 2024,
+        "price": 165000,
+        "mileage": 0,
+        "color": "Silver",
+        "transmission": "Manual",
+        "fuel_type": "Petrol",
+        "engine": "4.0L Naturally Aspirated",
+        "horsepower": 502,
+        "acceleration": "0-100: 3.2s",
+        "top_speed": "318 km/h",
+        "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect fill='%232a2a2a' width='500' height='350'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3E911 GT3%3C/text%3E%3Ctext x='50%25' y='60%25' font-size='24' fill='%23888' text-anchor='middle'%3E502 hp Performance Beast%3C/text%3E%3C/svg%3E",
+        "description": "Track-focused performance beast with pure driving engagement.",
+        "features": [
+            "Fixed Rear Wing",
+            "Sport Exhaust",
+            "Race Brakes",
+            "Lightweight Design"
+        ],
+        "status": "available",
+        "created_at": "2026-04-21 06:16:00"
+    },
+    {
+        "id": 3,
+        "name": "Cayenne GTS",
+        "brand": "Porsche",
+        "year": 2024,
+        "price": 135000,
+        "mileage": 0,
+        "color": "Metallic Blue",
+        "transmission": "Automatic",
+        "fuel_type": "Petrol",
+        "engine": "4.0L Twin-Turbo",
+        "horsepower": 473,
+        "acceleration": "0-100: 4.0s",
+        "top_speed": "266 km/h",
+        "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect fill='%231f4788' width='500' height='350'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3ECayenne GTS%3C/text%3E%3Ctext x='50%25' y='60%25' font-size='24' fill='%23aaa' text-anchor='middle'%3ELuxury SUV%3C/text%3E%3C/svg%3E",
+        "description": "Ultimate luxury SUV combining performance and elegance.",
+        "features": [
+            "Panoramic Roof",
+            "Air Suspension",
+            "Power Tailgate",
+            "HUD Display"
+        ],
+        "status": "available",
+        "created_at": "2026-04-21 06:16:00"
+    },
+    {
+        "id": 4,
+        "name": "Panamera Turbo",
+        "brand": "Porsche",
+        "year": 2024,
+        "price": 152000,
+        "mileage": 0,
+        "color": "Pearl White",
+        "transmission": "Automatic",
+        "fuel_type": "Petrol",
+        "engine": "4.0L Twin-Turbo",
+        "horsepower": 550,
+        "acceleration": "0-100: 3.2s",
+        "top_speed": "305 km/h",
+        "image": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 350'%3E%3Crect fill='%23f5f5f5' width='500' height='350'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='%231a1a1a' text-anchor='middle' dominant-baseline='middle' font-weight='bold'%3EPanamera Turbo%3C/text%3E%3Ctext x='50%25' y='60%25' font-size='24' fill='%23555' text-anchor='middle'%3EExecutive Performance%3C/text%3E%3C/svg%3E",
+        "description": "Executive sedan with supercar performance and luxury.",
+        "features": [
+            "Adaptive Climate Control",
+            "Massage Seats",
+            "Premium Leather",
+            "4-Wheel Steering"
+        ],
+        "status": "available",
+        "created_at": "2026-04-21 06:16:00"
+    }
+]
